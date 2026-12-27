@@ -9,11 +9,11 @@
   "dependencies": {
     "groq-sdk": "^0.26.0",
     "@vercel/speed-insights": "^1.2.0",
-    "chart.js": "^4.4.0",
+    "chart.js": "^4.6.4",
     "exceljs": "^4.4.0",
     "firebase": "^11.9.1",
     "jspdf": "^3.0.1",
-    "jszip": "^3.10.1",
+    "jszip": "^3.10.2",
     "nodemailer": "^6.9.7",
     "stripe": "^16.2.0"
   },
